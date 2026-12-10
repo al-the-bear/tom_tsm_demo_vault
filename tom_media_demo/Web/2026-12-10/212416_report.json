@@ -1,0 +1,112 @@
+{
+  "report": "tom_media_demo",
+  "at": "2026-12-10T21:24:09.338Z",
+  "started": "2026-12-10T21:21:21.248Z",
+  "device": {
+    "platform": "Web",
+    "osVersion": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "processors": 10,
+    "memoryBytes": 34359738368,
+    "appName": "Tom Media Demo",
+    "appVersion": "0.1.1+2"
+  },
+  "checks": [
+    {
+      "title": "Transcription (sherpa-onnx)",
+      "tag": "TRANSCRIPT_CHECK",
+      "at": "2026-12-10T21:24:09.337Z",
+      "elapsedMs": 168089,
+      "passed": true,
+      "failures": [],
+      "lines": [
+        "TRANSCRIPT_CHECK engine \"web worker\"",
+        "TRANSCRIPT_CHECK threads 1",
+        "TRANSCRIPT_CHECK whisper-base {\"openMs\":48771,\"fetchMs\":47562,\"loadMs\":991,\"en_clean\":{\"wer\":4.4,\"bound\":9,\"rtf\":0.3,\"ms\":12430,\"segments\":6,\"words\":0,\"language\":\"en\"},\"en_noisy\":{\"wer\":10.5,\"bound\":14,\"rtf\":0.28,\"ms\":11848,\"segments\":5,\"words\":0,\"language\":\"en\"},\"en_two\":{\"wer\":13.8,\"bound\":17,\"rtf\":0.26,\"ms\":15754,\"segments\":8,\"words\":0,\"language\":\"en\"},\"en_uneven\":{\"wer\":15.5,\"bound\":17,\"rtf\":0.26,\"ms\":15891,\"segments\":8,\"words\":0,\"language\":\"en\"},\"de_clean\":{\"wer\":23.3,\"bound\":33,\"rtf\":0.27,\"ms\":12213,\"segments\":6,\"words\":0,\"language\":\"de\"},\"de_noisy\":{\"wer\":79.5,\"bound\":99,\"rtf\":0.28,\"ms\":12633,\"segments\":5,\"words\":0,\"language\":\"fr\"},\"de_two\":{\"wer\":18.9,\"bound\":24,\"rtf\":0.3,\"ms\":18367,\"segments\":9,\"words\":0,\"language\":\"de\"},\"de_noisy told de\":{\"wer\":65.8,\"bound\":99,\"language\":\"de\"}}",
+        "TRANSCRIPT_CHECK licences [\"silero-vad\",\"whisper-base-int8\"]",
+        "TRANSCRIPT_CHECK_FAILURES []"
+      ],
+      "report": {
+        "engine": "web worker",
+        "threads": 1,
+        "whisper-base": {
+          "openMs": 48771,
+          "fetchMs": 47562,
+          "loadMs": 991,
+          "en_clean": {
+            "wer": 4.4,
+            "bound": 9,
+            "rtf": 0.3,
+            "ms": 12430,
+            "segments": 6,
+            "words": 0,
+            "language": "en"
+          },
+          "en_noisy": {
+            "wer": 10.5,
+            "bound": 14,
+            "rtf": 0.28,
+            "ms": 11848,
+            "segments": 5,
+            "words": 0,
+            "language": "en"
+          },
+          "en_two": {
+            "wer": 13.8,
+            "bound": 17,
+            "rtf": 0.26,
+            "ms": 15754,
+            "segments": 8,
+            "words": 0,
+            "language": "en"
+          },
+          "en_uneven": {
+            "wer": 15.5,
+            "bound": 17,
+            "rtf": 0.26,
+            "ms": 15891,
+            "segments": 8,
+            "words": 0,
+            "language": "en"
+          },
+          "de_clean": {
+            "wer": 23.3,
+            "bound": 33,
+            "rtf": 0.27,
+            "ms": 12213,
+            "segments": 6,
+            "words": 0,
+            "language": "de"
+          },
+          "de_noisy": {
+            "wer": 79.5,
+            "bound": 99,
+            "rtf": 0.28,
+            "ms": 12633,
+            "segments": 5,
+            "words": 0,
+            "language": "fr"
+          },
+          "de_two": {
+            "wer": 18.9,
+            "bound": 24,
+            "rtf": 0.3,
+            "ms": 18367,
+            "segments": 9,
+            "words": 0,
+            "language": "de"
+          },
+          "de_noisy told de": {
+            "wer": 65.8,
+            "bound": 99,
+            "language": "de"
+          }
+        },
+        "licences": [
+          "silero-vad",
+          "whisper-base-int8"
+        ]
+      }
+    }
+  ],
+  "guided": []
+}
