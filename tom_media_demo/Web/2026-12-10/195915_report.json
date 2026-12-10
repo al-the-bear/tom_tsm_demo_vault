@@ -1,0 +1,43 @@
+{
+  "report": "tom_media_demo",
+  "at": "2026-12-10T19:59:07.743Z",
+  "started": "2026-12-10T19:56:26.374Z",
+  "device": {
+    "platform": "Web",
+    "osVersion": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15",
+    "processors": 8,
+    "appName": "Tom Media Demo",
+    "appVersion": "0.1.1+2"
+  },
+  "checks": [
+    {
+      "title": "Transcription (sherpa-onnx)",
+      "tag": "TRANSCRIPT_CHECK",
+      "at": "2026-12-10T19:59:07.742Z",
+      "elapsedMs": 161368,
+      "passed": false,
+      "failures": [
+        "whisper-base: minified:eR: whisper-base cannot be loaded. (openRecognizer: Program terminated with exit(-1))"
+      ],
+      "lines": [
+        "TRANSCRIPT_CHECK engine \"web worker\"",
+        "TRANSCRIPT_CHECK threads 1",
+        "TRANSCRIPT_CHECK whisper-base {\"error\":\"minified:eR: whisper-base cannot be loaded. (openRecognizer: Program terminated with exit(-1))\"}",
+        "TRANSCRIPT_CHECK licences [\"silero-vad\",\"whisper-base-int8\"]",
+        "TRANSCRIPT_CHECK_FAILURES [\"whisper-base: minified:eR: whisper-base cannot be loaded. (openRecognizer: Program terminated with exit(-1))\"]"
+      ],
+      "report": {
+        "engine": "web worker",
+        "threads": 1,
+        "whisper-base": {
+          "error": "minified:eR: whisper-base cannot be loaded. (openRecognizer: Program terminated with exit(-1))"
+        },
+        "licences": [
+          "silero-vad",
+          "whisper-base-int8"
+        ]
+      }
+    }
+  ],
+  "guided": []
+}
